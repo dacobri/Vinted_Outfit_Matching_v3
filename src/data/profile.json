@@ -1,0 +1,11 @@
+{
+  "name": "Brice",
+  "city": "Barcelona",
+  "sizes": {
+    "top": "M",
+    "bottom": "M",
+    "shoes": "EU 42"
+  },
+  "stylePreferences": ["Casual", "Classic", "Formal", "Sporty"],
+  "favoriteColors": ["Black", "White", "Navy", "Grey", "Beige", "Brown", "Green", "Blue", "Teal", "Burgundy", "Olive"]
+}

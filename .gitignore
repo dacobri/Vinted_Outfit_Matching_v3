@@ -1,0 +1,22 @@
+node_modules
+.next
+out
+.env
+.env.local
+.DS_Store
+*.log
+public/sw.js
+public/workbox-*.js
+public/worker-*.js
+public/sw.js.map
+public/workbox-*.js.map
+public/worker-*.js.map
+# catalog_embeddings.bin (~65 MB) is intentionally TRACKED so the deployed
+# build has the semantic search index without a runtime regeneration step.
+# GitHub accepts files up to 100 MB per blob; Vercel copies it into the
+# serverless function's read-only filesystem automatically.
+src/data/wardrobe_images/*
+!src/data/wardrobe_images/.gitkeep
+coverage
+tsconfig.tsbuildinfo
+.vercel

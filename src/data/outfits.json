@@ -1,0 +1,24 @@
+{
+  "outfits": [
+    {
+      "id": "dc560f99",
+      "name": "Monday Work Outfit",
+      "items": [
+        { "source": "wardrobe", "id": "d41907d0", "category": "top" },
+        { "source": "wardrobe", "id": "5c131396", "category": "bottom" }
+      ],
+      "notes": "Blue shirt + beige chinos",
+      "createdAt": "2026-03-17T23:26:56.301013"
+    },
+    {
+      "id": "cab6a20c",
+      "name": "Casual Friday",
+      "items": [
+        { "source": "wardrobe", "id": "e297b1d0", "category": "top" },
+        { "source": "wardrobe", "id": "ea2103fe", "category": "bottom" },
+        { "source": "wardrobe", "id": "b79782d7", "category": "shoes" }
+      ],
+      "createdAt": "2026-03-18T13:12:13.096174"
+    }
+  ]
+}
