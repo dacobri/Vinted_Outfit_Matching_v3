@@ -6,7 +6,7 @@ V3 is a mobile-app iteration of Assignment 2. The Streamlit front end has been r
 
 ## Live demo
 
-See `deployment.txt` for the Vercel URL.
+The deployed Vercel URL is linked in the **About** section of this GitHub repository (top-right of the repo page).
 
 ## Feature overview
 
