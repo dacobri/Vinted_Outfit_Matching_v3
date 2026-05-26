@@ -1,8 +1,8 @@
-# Vinted Outfit Match V3
+# AI Stylist — Vinted Outfit Match
 
-AI-powered wardrobe and styling prototype built for the ESADE MIBA course *Prototyping Products with Data & AI* (2026), Assignment 3.
+An AI-powered wardrobe and styling app: photograph your clothes, get outfit recommendations from a three-agent Claude crew, and preview looks with virtual try-on — all over a 44,425-item Vinted catalog.
 
-V3 is a mobile-app iteration of Assignment 2. The Streamlit front end has been rebuilt as a Next.js 14 Progressive Web App wrapped in an iPhone frame on desktop, background removal runs on device with WebGPU ONNX inference, and the single-agent stylist has been replaced with a three-agent Claude crew backed by embedding search over the 44,425-item Vinted catalog.
+This is the most complete of three iterations, rebuilt from earlier Streamlit prototypes into a Next.js 14 Progressive Web App wrapped in an iPhone frame on desktop. Background removal runs on device with WebGPU ONNX inference, and the original single-agent stylist has been replaced with a three-agent Claude crew backed by embedding search over the catalog.
 
 ## Live demo
 
